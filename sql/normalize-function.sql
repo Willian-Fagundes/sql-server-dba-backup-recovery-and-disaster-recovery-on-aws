@@ -1,0 +1,11 @@
+CREATE FUNCTION dbo.removeAcentos(@texto VARCHAR(255))
+
+RETURNS VARCHAR (255)
+AS 
+BEGIN 
+RETURN 
+
+LOWER(@texto COLLATE SQL_Latin1_General_CP1253_CI_AI) 
+		COLLATE SQL_Latin1_General_CP1_CI_AS;
+END;
+
